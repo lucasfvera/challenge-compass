@@ -1,0 +1,96 @@
+.house-card {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid rgb(203, 203, 203);
+  padding: 1rem;
+  gap: 2rem;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.house-card:hover {
+  background-color: var(--primary-color-transparent);
+  border: 1px solid var(--primary-color-hover);
+}
+
+.house-card__header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.error-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  background: #fff0f0;
+  border: 1px solid #ffcccc;
+  border-radius: 8px;
+  margin: 2rem auto;
+  max-width: 400px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.list-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  grid-template-rows: 1fr;
+  gap: 2rem;
+}
+
+.base-layout {
+  width: 100%;
+  padding: 3rem;
+}
+
+/* TEXT STYLES */
+
+.text-sm {
+  font-size: 0.875rem;
+  margin: 0;
+}
+
+.text-md {
+  font-size: 1.25rem;
+  margin: 0;
+}
+
+.text-lg {
+  font-size: 1.75rem;
+  margin: 0;
+}
+
+.text-bold {
+  font-weight: bold;
+}
+
+/* BUTTON STYLES */
+
+.button-link {
+  border: none;
+  background-color: inherit;
+  cursor: pointer;
+  font-size: 1rem;
+  text-decoration: underline;
+}
+
+.button-link:hover {
+  color: var(--primary-color-hover);
+}
+
+.button-destroy {
+  margin-top: 1rem;
+  padding: 0.5rem 1.5rem;
+  background: #b00020;
+  color: #fff;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.button-destroy:hover {
+  background: #d32f2f;
+}

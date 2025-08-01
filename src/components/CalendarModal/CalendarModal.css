@@ -1,0 +1,6 @@
+.calendar-modal__content {
+  padding: 1rem;
+  background-color: whitesmoke;
+  width: 480px;
+  min-height: 560px;
+}

@@ -1,0 +1,11 @@
+.reset-modal {
+  border: none;
+  background: none;
+  padding: 0;
+}
+
+.basic-modal__content {
+  background-color: whitesmoke;
+  width: 480px;
+  height: 560px;
+}
